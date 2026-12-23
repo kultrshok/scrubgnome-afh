@@ -1,61 +1,61 @@
 # Scrubgnome Away from Home: FAQ
 
-*Twig's answers to the questions people actually ask. Video edition (Android app + iPhone web app).*
+Video application (Android and web).
 
-## The basics
+## General
 
-**What does it do?**
-It strips the hidden "snitch" data out of phone videos before you post them: GPS location, recording date and time, phone make and model, software version, hidden data tracks and vendor junk. The picture and sound are not touched. Nothing is re-encoded.
+**Removed data**
+GPS location, recording date and time, phone make and model, software version, hidden data tracks and vendor trailers. Video and audio are not re-encoded.
 
-**Does my video get uploaded anywhere?**
-No. The Android app has no internet permission at all, and the iPhone web page is locked by its security policy so it *can't* send data anywhere. All the work happens on your phone.
+**Uploads**
+None. The Android app has no internet permission; the web page's security policy blocks sending data.
 
-**Which files does it handle?**
-MP4, MOV and 3GP, which covers everything phones record. WebM and MKV aren't supported.
+**Formats**
+MP4, MOV and 3GP. WebM and MKV are not supported.
 
-**Why does my clean copy have a random name?**
-Phone file names like `PXL_20261108_001736.mp4` are timestamps. The clean copy gets `scrubbed_<random>` instead.
+**Random file names**
+Phone file names such as `PXL_<date>_<time>.mp4` are timestamps. Clean copies are named `scrubbed_<random>`.
 
-## iPhone
+## iPhone and web version
 
-**How do I install it?**
-Open **kultrshok.github.io/scrubgnome-afh** in Safari, then tap **Share → Add to Home Screen**. After the first visit it works offline.
+**Installation**
+Open `https://kultrshok.github.io/scrubgnome-afh/` in Safari and select **Share → Add to Home Screen**. It works offline after the first visit.
 
-**Photo Library or Browse?**
-Use **Browse** (the Files picker) when you can. It hands over the untouched original. The Photo Library option may give Twig a re-compressed copy, which still scrubs fine but isn't the original.
+**Photo Library or Browse**
+**Browse** (Files) supplies the original file. The Photo Library can supply a re-compressed copy.
 
-**I got "Something survived the scrub". What now?**
-Don't post that one. Twig still saves a copy named `NOT_CLEAN_recheck_<random>` so you can keep it and recheck it later: tap **Save copy for rechecking** (then **Save Video**), tap **Scrub another**, and load the copy back in to see exactly what's left. Turn on **Geek mode** for the full list. If it keeps failing, run it through desktop Scrubgnome.
+**"Something survived the scrub"**
+Do not post the file. A copy named `NOT_CLEAN_recheck_<random>` can be kept: select **Save copy for rechecking**, **Save Video**, then **Scrub another** and load the copy. **Geek mode** lists what remains. If it persists, use desktop Scrubgnome.
 
-**I updated the app but the home-screen icon didn't change.**
-iOS never refreshes home-screen icons. Delete the home-screen app and add it again from Safari.
+**Home-screen icon after an update**
+iOS does not refresh home-screen icons. Delete the home-screen application and add it again from Safari.
 
 ## Android
 
-**How do I install it?**
-Download the APK from the repo's **Releases** page (or **Actions → latest Build APK → Artifacts**), open it on your phone, and allow installs from that app once. Needs Android 10 or newer.
+**Installation**
+Download the APK from **Releases** (or **Actions → latest Build APK → Artifacts**), open it and allow installation once. Requires Android 10 or later.
 
-**Can I scrub straight from my gallery?**
-Yes. Share a video to **Scrub with Twig**. Clean copies land in `Movies/Scrubgnome/`.
+**Sharing from the gallery**
+Share a video to **Scrub with Twig**. Clean copies are saved to `Movies/Scrubgnome/`.
 
-## The tracking-tone check
+## Ultrasonic tone check
 
-**What is "Listen for hidden tracking tones"?**
-Some ad trackers play near-ultrasonic beacons (17.5–22 kHz) that phones hear and people don't. Twig scans the audio for them and tells you what he heard.
+**Function**
+Scans the audio for near-ultrasonic beacons (17.5 to 22 kHz) and reports the result.
 
-**Twig says he heard a tone. Am I being tracked?**
-Maybe. It's a warning, not proof. Phone chargers, screens and pest repellers can whine up there too. The pocket edition can't remove tones; desktop Scrubgnome's audio cleaning can.
+**A detected tone**
+A warning, not proof of tracking. Chargers, screens and pest repellers can produce tones in the same band. AFH does not remove tones; desktop Scrubgnome's audio cleaning does.
 
-**Can it miss things?**
-Yes. A very faint beacon under loud audio can slip past, and it can't detect watermarks hidden inside the audible range.
+**Missed detections**
+A faint beacon under loud audio can be missed. Watermarks within the audible range are not detected.
 
 ## Limits
 
-**Does scrubbing hide where I filmed it?**
-It removes the *hidden* data only. A street sign, a landmark, a reflection or a distinctive sound (like a jet overhead) in the video itself is still there. Desktop Scrubgnome has tools for the sound side.
+**Filming location**
+Only hidden data is removed. Signs, landmarks, reflections and distinctive sounds in the recording remain. Desktop Scrubgnome addresses the audio.
 
-**Is it really lossless?**
-Yes. Metadata blocks are swapped for same-size blank blocks, so every pointer in the file stays valid and the video and audio are bit-for-bit identical.
+**Lossless processing**
+Metadata blocks are replaced with blank blocks of the same size; video and audio are bit-for-bit identical.
 
 ---
 Author: kultrshok · MIT License · Generated with AI
