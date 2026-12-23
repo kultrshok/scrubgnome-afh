@@ -5,7 +5,7 @@
 > "Great gears! Your video is blabbing where, when and with what you filmed it. Hand it over." — Twig
 
 Scrubgnome Away from Home (AFH) is the Android sidekick to desktop
-[Scrubgnome](https://github.com/kultrshok/hidemydoppler). It does one job fast:
+[Scrubgnome](https://github.com/kultrshok/scrubgnome). It does one job fast:
 
 1. **Pick** a video (or *Share* one to "Scrub with Twig" from your gallery).
 2. **See** what it's leaking: GPS location, recording time, phone make/model, software version, hidden data tracks.
